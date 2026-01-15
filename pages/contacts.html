@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакты — AITUC</title>
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="../index.html" aria-label="AITUC — на главную">
+        <span class="brand__mark" aria-hidden="true">AITUC</span>
+        <span class="brand__text">College at AITU</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="../index.html">Главная</a>
+        <a class="nav__link" href="about.html">О колледже</a>
+        <a class="nav__link" href="programs.html">Программы</a>
+        <a class="nav__link nav__link--active" href="contacts.html">Контакты</a>
+      </nav>
+
+      <a class="btn btn--primary header__cta" href="contacts.html">Поступить</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Контакты</h1>
+        <p class="lead">Оставь заявку — и мы свяжемся с тобой.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Адрес и связь</h2>
+          <ul class="list">
+            <li><strong>Email:</strong> <a href="mailto:info@aituc.example">info@aituc.example</a></li>
+            <li><strong>Телефон:</strong> <a href="tel:+77172645710">+7 (7172) 64-57-10</a></li>
+            <li><strong>Город:</strong> Астана</li>
+          </ul>
+
+          <div class="note">
+            <p class="muted">
+              *Контакты можно оформить в стиле AITU: отдельный блок “Контакты” в подвале и на странице. :contentReference[oaicite:1]{index=1}
+            </p>
+          </div>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <h2>Форма заявки</h2>
+
+          <label class="field">
+            <span class="field__label">Имя</span>
+            <input class="input" type="text" name="name" placeholder="Например, Аружан" required />
+          </label>
+
+          <label class="field">
+            <span class="field__label">Email</span>
+            <input class="input" type="email" name="email" placeholder="name@example.com" required />
+          </label>
+
+          <label class="field">
+            <span class="field__label">Сообщение</span>
+            <textarea class="input input--area" name="message" rows="4" placeholder="Хочу узнать про поступление..." required></textarea>
+          </label>
+
+          <button class="btn btn--primary" type="submit">Отправить</button>
+          <p class="muted small">JS не требуется — форма учебная.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__bottom">
+      <small class="muted">© AITUC, 2026</small>
+    </div>
+  </footer>
+</body>
+</html>

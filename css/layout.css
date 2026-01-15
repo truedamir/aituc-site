@@ -1,0 +1,115 @@
+/* Header */
+.site-header{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255,255,255,.9);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header__inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+}
+
+/* Hero */
+.hero{
+  padding: 44px 0 28px;
+}
+
+.hero__grid{
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+  align-items: center;
+}
+
+.hero__media{
+  border-radius: calc(var(--radius) + 6px);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+}
+
+.hero__img{
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.hero__actions{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 16px 0 14px;
+}
+
+/* Cards grid */
+.cards{
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr;
+}
+
+.cards--2{ grid-template-columns: 1fr; }
+.cards--3{ grid-template-columns: 1fr; }
+
+/* Two column layout */
+.two-col{
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr;
+}
+
+/* Footer */
+.site-footer{
+  border-top: 1px solid var(--line);
+  padding: 26px 0;
+  background: #ffffff;
+}
+
+.footer__grid{
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr;
+}
+
+.footer__bottom{
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+/* Breakpoints */
+@media (min-width: 768px){
+  .hero__grid{ grid-template-columns: 1.2fr .8fr; }
+  .cards--2{ grid-template-columns: repeat(2, 1fr); }
+  .cards--3{ grid-template-columns: repeat(2, 1fr); }
+  .two-col{ grid-template-columns: 1.2fr .8fr; }
+  .footer__grid{ grid-template-columns: 1.2fr .9fr .9fr; }
+  .hero__img{ height: 360px; }
+}
+
+@media (min-width: 1024px){
+  .cards--3{ grid-template-columns: repeat(3, 1fr); }
+  .hero__img{ height: 420px; }
+}
+.section__head--center { text-align: center; }
+.center { margin-inline: auto; text-align: center; }
+
+.vendor-logos{
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  justify-items: center;
+  margin-top: 26px;
+}
+
+@media (min-width: 768px){
+  .vendor-logos{ grid-template-columns: repeat(4, 1fr); }
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AITUC — Колледж при Astana IT University</title>
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="AITUC — на главную">
+        <span class="brand__mark" aria-hidden="true">AITUC</span>
+        <span class="brand__text">College at AITU</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link nav__link--active" href="index.html">Главная</a>
+        <a class="nav__link" href="pages/about.html">О колледже</a>
+        <a class="nav__link" href="pages/programs.html">Программы</a>
+        <a class="nav__link" href="pages/contacts.html">Контакты</a>
+      </nav>
+
+      <a class="btn btn--primary header__cta" href="pages/contacts.html">Поступить</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1>AITUC — информационный сайт колледжа при Astana IT University</h1>
+          <p class="lead">
+            Колледж AITUC помогает получить практические IT-навыки, подготовиться к индустрии и продолжить путь в экосистеме AITU.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="pages/programs.html">Смотреть программы</a>
+            <a class="btn btn--ghost" href="pages/about.html">Узнать больше</a>
+          </div>
+
+          <ul class="stats" aria-label="Коротко о колледже">
+            <li class="stat">
+              <span class="stat__num">4+</span>
+              <span class="stat__label">направления</span>
+            </li>
+            <li class="stat">
+              <span class="stat__num">Практика</span>
+              <span class="stat__label">в проектах</span>
+            </li>
+            <li class="stat">
+              <span class="stat__num">AITU</span>
+              <span class="stat__label">экосистема</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__media" role="img" aria-label="Учёба и кампус">
+          <!-- Можно поставить картинку фоном через CSS или вставить img -->
+          <img class="hero__img" src="images/hero.jpg" alt="Студенты и кампус" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <header class="section__head">
+          <h2>Почему AITUC</h2>
+          <p class="muted">Структура секций и карточки — как на типичных страницах AITU (инфраструктура/контакты/FAQ).</p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <h3 class="card__title">Практико-ориентированное обучение</h3>
+            <p class="card__text">Фокус на задачах, приближенных к реальным проектам и командной работе.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Единый стиль и навигация</h3>
+            <p class="card__text">Одинаковая шапка/подвал на всех страницах — удобно пользователю и проверяющему.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Адаптивная вёрстка</h3>
+            <p class="card__text">Mobile → Tablet → Desktop, сетки на Grid/Flex без фреймворков.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <header class="section__head">
+          <h2>FAQ</h2>
+          <p class="muted">Короткий блок вопросов/ответов (часто встречается на AITU-сайте).</p>
+        </header>
+
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__q">Нужен ли опыт программирования?</summary>
+            <p class="faq__a">Нет. Важно желание учиться и базовая компьютерная грамотность.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__q">Есть ли практика?</summary>
+            <p class="faq__a">Да, в учебных проектах и командных заданиях.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__q">Как связаться?</summary>
+            <p class="faq__a">Смотри страницу «Контакты» — там форма и адрес.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <div class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true">AITUC</span>
+          <span class="brand__text">College at AITU</span>
+        </div>
+        <p class="muted">Учебный проект: многостраничный сайт на HTML + CSS (без backend).</p>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Страницы</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="pages/about.html">О колледже</a></li>
+          <li><a href="pages/programs.html">Программы</a></li>
+          <li><a href="pages/contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Контакты</h2>
+        <ul class="footer__list">
+          <li><a href="mailto:info@aituc.example">info@aituc.example</a></li>
+          <li><span class="muted">Астана, пр. Мангилик Ел C1</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <small class="muted">© AITUC, 2026</small>
+    </div>
+  </footer>
+</body>
+</html>
